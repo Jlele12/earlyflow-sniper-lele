@@ -20,8 +20,7 @@ re-entered.
 
 ## Why these numbers
 
-The dev window's grid sweep (`tools/grid.ts` over `tools/sim.ts`, an independent re-implementation
-of the replay's market model) showed the shipped sniper family sitting just under break-even at the
+The dev window's grid sweep (a local copy of the kit's simulator tooling, kept out of the entry repository) showed the shipped sniper family sitting just under break-even at the
 default settings, and a flat positive region once the entry filter was tightened to launches with
 few early buyers and moderate reserves and the stop was tightened to 200 bps: every nearby cell
 (sl 200–300, hold 2–5, tp 3000+) was positive, so the setting is not a single lucky cell. Slippage
